@@ -18,8 +18,8 @@ program = "/mnt/c/Users/atty/AppData/Local/1Password/app/8/op-ssh-sign-wsl"
 program = "{{ .chezmoi.destDir }}/.local/bin/ssh-keygen-force-agent"
 {{- end }}
 
-[git]
-sign-on-push = true
+[revsets]
+git-sign-on-push = "~signed() & mine()"
 
 [ui]
 pager = "delta"

@@ -27,7 +27,7 @@ oauth_export_env = ""
 
 [tools]
 age = { version = "1.3.2", lazy = true }
-"atuin" = { "version" = "18.24.1", "lazy" = true, "os" = [
+"atuin" = { "version" = "18.25.1", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
@@ -46,28 +46,28 @@ age = { version = "1.3.2", lazy = true }
   "macos/arm64",
   "macos/x64",
 ] }
-"bun" = { "version" = "1.4.3", "lazy" = true, "os" = [
+"bun" = { "version" = "1.4.5", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
   "macos/x64",
   "windows/x64",
 ] }
-"carapace" = { "version" = "1.8.0", "lazy" = true, "os" = [
+"carapace" = { "version" = "1.8.5", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
   "macos/x64",
   "windows/x64",
 ] }
-"cargo-binstall" = { "version" = "1.25.3", "lazy" = true, "os" = [
+"cargo-binstall" = { "version" = "1.28.0", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
   "macos/x64",
   "windows/x64",
 ] }
-"github:julez-dev/chatuino" = { "version" = "1.3.0", "lazy" = true, "lazy_bins" = [
+"github:julez-dev/chatuino" = { "version" = "1.5.1", "lazy" = true, "lazy_bins" = [
   "chatuino",
 ], "os" = [
   "linux/arm64",
@@ -76,36 +76,36 @@ age = { version = "1.3.2", lazy = true }
   "macos/x64",
   "windows/x64",
 ] }
-"claude" = { "version" = "2.1.302", "lazy" = true, "os" = [
+"claude" = { "version" = "2.1.331", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
   "macos/x64",
   "windows/x64",
 ] }
-"codex" = { "version" = "0.163.0", "lazy" = true, "os" = [
+"codex" = { "version" = "0.172.0", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
   "macos/x64",
   "windows/x64",
 ] }
-"delta" = { "version" = "0.20.1", "lazy" = true, "os" = [
+"delta" = { "version" = "0.22.0", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
   "windows/x64",
 ] }
-"deno" = { "version" = "2.9.7", "lazy" = true, "os" = [
+"deno" = { "version" = "2.9.8", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
   "macos/x64",
   "windows/x64",
 ] }
-entire = "0.12.2"
+entire = "0.13.4"
 "cargo:eza" = { "version" = "0.23.5", "lazy" = true, "lazy_bins" = ["eza"] }
-"fd" = { "version" = "10.5.0", "lazy" = true, "os" = [
+"fd" = { "version" = "10.5.2", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
@@ -119,7 +119,7 @@ entire = "0.12.2"
   "macos/x64",
   "windows/x64",
 ] }
-"github-cli" = { "version" = "2.102.0", "lazy" = true, "os" = [
+"github-cli" = { "version" = "2.105.0", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
@@ -140,7 +140,7 @@ entire = "0.12.2"
   "macos/x64",
   "windows/x64",
 ] }
-"jj" = { "version" = "0.46.0", "lazy" = true, "os" = [
+"jj" = { "version" = "0.47.1", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
@@ -153,7 +153,7 @@ entire = "0.12.2"
   "linux/arm64",
   "linux/x64",
 ] }
-"node" = { "version" = "26.12.0", "lazy" = true, "os" = [
+"node" = { "version" = "26.13.1", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
@@ -169,35 +169,35 @@ entire = "0.12.2"
   "macos/x64",
   "windows/x64",
 ] }
-"process-compose" = { "version" = "1.122.0", "lazy" = true, "os" = [
+"process-compose" = { "version" = "1.124.0", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
   "macos/x64",
   "windows/x64",
 ] }
-"restic" = { "version" = "0.19.1", "lazy" = true, "os" = [
+"restic" = { "version" = "0.20.0", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
   "macos/x64",
   "windows/x64",
 ] }
-"ripgrep" = { "version" = "15.2.0", "lazy" = true, "os" = [
+"ripgrep" = { "version" = "16.0.0", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
   "macos/x64",
   "windows/x64",
 ] }
-"ruby" = { "version" = "4.0.7", "lazy" = true, "os" = [
+"ruby" = { "version" = "4.0.10", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
   "macos/x64",
   "windows/x64",
 ] }
-"aqua:rust-lang/rustup" = { "version" = "1.29.1", "lazy" = true, "lazy_bins" = [
+"aqua:rust-lang/rustup" = { "version" = "1.29.3", "lazy" = true, "lazy_bins" = [
   "rustup",
 ], "os" = [
   "linux/arm64",
@@ -221,7 +221,7 @@ entire = "0.12.2"
   "macos/x64",
   "windows/x64",
 ] }
-"starship" = { "version" = "1.26.0", "lazy" = true, "os" = [
+"starship" = { "version" = "1.27.0", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
@@ -258,7 +258,7 @@ entire = "0.12.2"
   "macos/x64",
   "windows/x64",
 ] }
-"github:UniClipboard/UniClipboard" = { "version" = "1.1.2", "lazy" = true, "lazy_bins" = [
+"github:UniClipboard/UniClipboard" = { "version" = "1.6.2", "lazy" = true, "lazy_bins" = [
   "uniclip",
 ], "matching" = "uniclipboard-cli-", "os" = [
   "linux/arm64",
@@ -267,7 +267,7 @@ entire = "0.12.2"
   "macos/x64",
   "windows/x64",
 ] }
-"usage" = { "version" = "7.0.2", "lazy" = true, "os" = [
+"usage" = { "version" = "7.4.1", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
@@ -288,7 +288,7 @@ entire = "0.12.2"
   "macos/x64",
   "windows/x64",
 ] }
-"zellij" = { "version" = "0.45.1", "lazy" = true, "os" = [
+"zellij" = { "version" = "0.46.0", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
@@ -316,30 +316,8 @@ version_order = "semver"
 [tools."http:blobdrop".platforms]
 "linux-x64" = { "url" = "https://github.com/vimpostor/blobdrop/releases/download/v{{ version }}/blobdrop-{{ version }}-x86_64-archlinux.pkg.tar.zst", "checksum" = "sha256:59e81ea9b72533c3ff548fb9bfd5c072134f3aacfde82298f86a41229e13c6ba", "size" = 141580 }
 
-[tools."http:ona"]
-version = "stable"
-lazy = true
-lazy_bins = ["ona"]
-os = [
-  "linux/arm64",
-  "linux/x64",
-  "macos/arm64",
-  "macos/x64",
-  "windows/arm64",
-  "windows/x64",
-]
-bin = "ona"
-
-[tools."http:ona".platforms]
-"linux-x64" = { "url" = "https://app.gitpod.io/releases/cli/stable/gitpod-linux-amd64" }
-"linux-arm64" = { "url" = "https://app.gitpod.io/releases/cli/stable/gitpod-linux-arm64" }
-"macos-x64" = { "url" = "https://app.gitpod.io/releases/cli/stable/gitpod-darwin-amd64" }
-"macos-arm64" = { "url" = "https://app.gitpod.io/releases/cli/stable/gitpod-darwin-arm64" }
-"windows-x64" = { "url" = "https://app.gitpod.io/releases/cli/stable/gitpod-windows-amd64.exe" }
-"windows-arm64" = { "url" = "https://app.gitpod.io/releases/cli/stable/gitpod-windows-arm64.exe" }
-
 [tools."http:onefetch"]
-version = "3.0.0"
+version = "3.3.0"
 lazy = true
 lazy_bins = ["onefetch"]
 os = ["linux/x64", "macos/arm64", "windows/x64"]
@@ -348,6 +326,6 @@ version_json_path = ".[].tag_name"
 version_order = "semver"
 
 [tools."http:onefetch".platforms]
-"linux-x64" = { "url" = "https://github.com/o2sh/onefetch/releases/download/{{ version }}/onefetch-linux.tar.gz", "checksum" = "sha256:ae5bbdcb44201b17b75ab76f1cfca103972bf168f06897466385c09a05a9e954", "size" = 6431563 }
-"macos-arm64" = { "url" = "https://github.com/o2sh/onefetch/releases/download/{{ version }}/onefetch-mac.tar.gz", "checksum" = "sha256:594b0e8ab771e9cffec8e788324b46b4f859dbfb472586231af8ee38c7f554b3", "size" = 5881704 }
-"windows-x64" = { "url" = "https://github.com/o2sh/onefetch/releases/download/{{ version }}/onefetch-win.tar.gz", "checksum" = "sha256:b17143631ccd4381705c9e118dd675b209e40ceda4ab6de196a9d7edf558e714", "size" = 6014409 }
+"linux-x64" = { "url" = "https://github.com/o2sh/onefetch/releases/download/{{ version }}/onefetch-linux.tar.gz", "checksum" = "sha256:664ca61395157d722cd70eb20549d250b36cfcf4a71aae5229bd928b8afd2301", "size" = 5974595 }
+"macos-arm64" = { "url" = "https://github.com/o2sh/onefetch/releases/download/{{ version }}/onefetch-mac.tar.gz", "checksum" = "sha256:ce507fcd2ca993c73acc247a0acc831924b55cd8d9e20efca0e2ba7fad962620", "size" = 5476232 }
+"windows-x64" = { "url" = "https://github.com/o2sh/onefetch/releases/download/{{ version }}/onefetch-win.tar.gz", "checksum" = "sha256:3b900747d75195fbfdc04cdd6c8f858d72918c67cba178526f26d68ab69f9653", "size" = 5898455 }
