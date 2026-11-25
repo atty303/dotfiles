@@ -31,7 +31,8 @@ def "nu-complete mise usage" [spans: list<string>] {
     }
 }
 
-def mise-completer [spans: list<string>] {
+def mise-completer [place: record] {
+    let spans = $place.command
     let args = $spans | skip 1
 
     if ($args | length) <= 1 {

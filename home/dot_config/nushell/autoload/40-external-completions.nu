@@ -1,4 +1,5 @@
-def carapace-completer [spans: list<string>] {
+def carapace-completer [place: record] {
+    let spans = $place.command
     CARAPACE_LENIENT=1 ^carapace $spans.0 nushell ...$spans | from json
 }
 

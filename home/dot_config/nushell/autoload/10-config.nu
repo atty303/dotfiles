@@ -139,11 +139,10 @@ $env.config.menus ++= [{
   output_mode: suggested_span
   marker: "| "
   type: {
-    layout: list
-    page_size: 10
-    description_position: after
+    layout: columnar
+    columns: 1
   }
-  source: {|buffer, _position| menu-completions $buffer }
+  source: {|buffer| menu-completions $buffer }
   style: {
     text: "#cdd6f4"
     selected_text: { fg: "#b4befe" bg: "#45475a" attr: b }

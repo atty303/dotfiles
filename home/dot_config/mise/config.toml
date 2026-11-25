@@ -112,7 +112,7 @@ entire = "0.13.4"
   "macos/x64",
   "windows/x64",
 ] }
-"fzf" = { "version" = "0.74.5", "lazy" = true, "os" = [
+"fzf" = { "version" = "0.75.0", "lazy" = true, "os" = [
   "linux/arm64",
   "linux/x64",
   "macos/arm64",
@@ -160,7 +160,7 @@ entire = "0.13.4"
   "macos/x64",
   "windows/x64",
 ] }
-"aqua:nushell/nushell" = { "version" = "0.115.1", "lazy" = true, "lazy_bins" = [
+"aqua:nushell/nushell" = { "version" = "0.117.0", "lazy" = true, "lazy_bins" = [
   "nu",
 ], "os" = [
   "linux/arm64",
