@@ -38,25 +38,21 @@ specifiers = ["0.117.0"]
 
 [tools."aqua:nushell/nushell"."platforms.linux-arm64"]
 checksum = "sha256:e1a4ff6baa2d7976bb51eccfd44295a871cdd0bc69890a5e9b3b83a0abd9acb1"
-checksum_source = "mise-versions"
 url = "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/nushell/nushell/releases/assets/729060198"
 
 [tools."aqua:nushell/nushell"."platforms.linux-x64"]
 checksum = "sha256:33b907da92b0e80bd10fea9fa0e8a1624cabfebd89ee2568e365da3c492ffc68"
-checksum_source = "mise-versions"
 url = "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/nushell/nushell/releases/assets/729055920"
 
 [tools."aqua:nushell/nushell"."platforms.macos-arm64"]
 checksum = "sha256:1d0e642ef3bff22113a82749a0fa24a0126f4fea0db46a5909e56e94a4b57527"
-checksum_source = "mise-versions"
 url = "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/nushell/nushell/releases/assets/729066896"
 
 [tools."aqua:nushell/nushell"."platforms.windows-x64"]
 checksum = "sha256:8a135f25d3f22f1542107eb117e94628af35ce65402cbc098bfb26914227d3b2"
-checksum_source = "mise-versions"
 url = "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/nushell/nushell/releases/assets/729111223"
 
@@ -203,25 +199,21 @@ specifiers = ["1.8.5"]
 
 [tools.carapace."platforms.linux-arm64"]
 checksum = "sha256:20e535215f9eeeb8257b3a2d5e9be909e676ca8bdb54cf2b26c03542337fe3c2"
-checksum_source = "mise-versions"
 url = "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/carapace-sh/carapace-bin/releases/assets/782913291"
 
 [tools.carapace."platforms.linux-x64"]
 checksum = "sha256:e0543a02199ecec90fc4f0dc2c5bd52bdc995b72a9f3c4788f82b13d62669436"
-checksum_source = "mise-versions"
 url = "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/carapace-sh/carapace-bin/releases/assets/782913494"
 
 [tools.carapace."platforms.macos-arm64"]
 checksum = "sha256:570917704105be2a2bb0f3d436bf13f772a151ddeb6d644767caba932598a28f"
-checksum_source = "mise-versions"
 url = "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/carapace-sh/carapace-bin/releases/assets/782913396"
 
 [tools.carapace."platforms.windows-x64"]
 checksum = "sha256:d8886fddfbd679d0acc9086abc77556649f3170f339bae0b91d3f591af19ec9e"
-checksum_source = "mise-versions"
 url = "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_windows_amd64.zip"
 url_api = "https://api.github.com/repos/carapace-sh/carapace-bin/releases/assets/782913452"
 
@@ -266,25 +258,21 @@ specifiers = ["2.1.331"]
 
 [tools.claude."platforms.linux-arm64"]
 checksum = "sha256:5b0eda499ef17ad35cf43061dfcbf5067cd6f210aa76c48d61fecae2b70d41f8"
-checksum_source = "mise-versions"
 url = "https://github.com/anthropics/claude-code/releases/download/v2.1.331/claude-linux-arm64.tar.gz"
 url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/784084271"
 
 [tools.claude."platforms.linux-x64"]
 checksum = "sha256:9f5a726b25eb1d3b7d04082eb12f308c834edbfad66ad6292fffb88856b53f1f"
-checksum_source = "mise-versions"
 url = "https://github.com/anthropics/claude-code/releases/download/v2.1.331/claude-linux-x64.tar.gz"
 url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/784084543"
 
 [tools.claude."platforms.macos-arm64"]
 checksum = "sha256:bed0f99361aaa41932d6d893eef35b02133b7a652e4c1dd845907bdb67908f82"
-checksum_source = "mise-versions"
 url = "https://github.com/anthropics/claude-code/releases/download/v2.1.331/claude-darwin-arm64.tar.gz"
 url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/784084261"
 
 [tools.claude."platforms.windows-x64"]
 checksum = "sha256:1de4e9dc9fea507cce988d27b1efae3baf9ef51120bc33fe8106e43109a2b8d9"
-checksum_source = "mise-versions"
 url = "https://github.com/anthropics/claude-code/releases/download/v2.1.331/claude-win32-x64.zip"
 url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/784084591"
 
@@ -295,25 +283,21 @@ specifiers = ["0.172.0"]
 
 [tools.codex."platforms.linux-arm64"]
 checksum = "sha256:faf17b8071927f33346a805dc8cb45de4e08c0d75cf0e5e68cecddca28b8861e"
-checksum_source = "mise-versions"
 url = "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-package-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/openai/codex/releases/assets/785025241"
 
 [tools.codex."platforms.linux-x64"]
 checksum = "sha256:63e3b00065ed7f62166d0522e17f663cb866a31d80d03e63365482ed34a1d991"
-checksum_source = "mise-versions"
 url = "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-package-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/openai/codex/releases/assets/785031494"
 
 [tools.codex."platforms.macos-arm64"]
 checksum = "sha256:0970016d48209a09c4039139629ed79b4a31c5e3d864e792c043419d98fa6466"
-checksum_source = "mise-versions"
 url = "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-package-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/openai/codex/releases/assets/785021808"
 
 [tools.codex."platforms.windows-x64"]
 checksum = "sha256:b723674d7caf26a3f55121a02d6cad8f3ac8ddf5860747a6edde1c904cf593af"
-checksum_source = "mise-versions"
 url = "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-package-x86_64-pc-windows-msvc.tar.gz"
 url_api = "https://api.github.com/repos/openai/codex/releases/assets/785029625"
 
@@ -324,25 +308,21 @@ specifiers = ["0.22.0"]
 
 [tools.delta."platforms.linux-arm64"]
 checksum = "sha256:9f462d3ffb74d188964f2f0c408619f1d63f60425f87f3dce83bab0db1c71313"
-checksum_source = "mise-versions"
 url = "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/781464908"
 
 [tools.delta."platforms.linux-x64"]
 checksum = "sha256:10d20fd7b7e0350e7996ff191a68bfd52093a2361c72b08f6fa10b31dd6782ce"
-checksum_source = "mise-versions"
 url = "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/781463517"
 
 [tools.delta."platforms.macos-arm64"]
 checksum = "sha256:1baa389d6de21e41f6de8a328ed2e19a4fdef6112641420bf591ead50299cab5"
-checksum_source = "mise-versions"
 url = "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/781465750"
 
 [tools.delta."platforms.windows-x64"]
 checksum = "sha256:c9e1eb86cceaa4713c47bdeb4ce2476b78ac7f1082dac8b9cb66cad508cbdd5c"
-checksum_source = "mise-versions"
 url = "https://github.com/dandavison/delta/releases/download/0.22.0/delta-0.22.0-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/781464813"
 
@@ -374,25 +354,21 @@ specifiers = ["0.13.4"]
 
 [tools.entire."platforms.linux-arm64"]
 checksum = "sha256:4d702394fc32986d23a3e0d1e37e42698994418580be62629baea578e47647e5"
-checksum_source = "mise-versions"
 url = "https://github.com/entireio/cli/releases/download/v0.13.4/entire_linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/entireio/cli/releases/assets/744300233"
 
 [tools.entire."platforms.linux-x64"]
 checksum = "sha256:c58879f9000764714b1e9d9c6803cb613de1d3e7e61f75563815618918f2128b"
-checksum_source = "mise-versions"
 url = "https://github.com/entireio/cli/releases/download/v0.13.4/entire_linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/entireio/cli/releases/assets/744300228"
 
 [tools.entire."platforms.macos-arm64"]
 checksum = "sha256:1ab8e96b596d4ece40ecf2173d53855676ee859d2dfc5c1b459157e192b18c9e"
-checksum_source = "mise-versions"
 url = "https://github.com/entireio/cli/releases/download/v0.13.4/entire_darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/entireio/cli/releases/assets/744300424"
 
 [tools.entire."platforms.windows-x64"]
 checksum = "sha256:80395e33c3500410e17026a4d83c3c832109d85cc6793b73f42909b929e86b70"
-checksum_source = "mise-versions"
 url = "https://github.com/entireio/cli/releases/download/v0.13.4/entire_windows_amd64.zip"
 url_api = "https://api.github.com/repos/entireio/cli/releases/assets/744300235"
 
@@ -403,25 +379,21 @@ specifiers = ["10.5.2"]
 
 [tools.fd."platforms.linux-arm64"]
 checksum = "sha256:4b144f38bd7352cd4c95020b58e8e575476e60edcdf1dc5e0733e3d01efba6dd"
-checksum_source = "mise-versions"
 url = "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/719978299"
 
 [tools.fd."platforms.linux-x64"]
 checksum = "sha256:985e24041e9ef6e9a38e9e088743405dde23d7220aa96740f091862167d9ff28"
-checksum_source = "mise-versions"
 url = "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/719976301"
 
 [tools.fd."platforms.macos-arm64"]
 checksum = "sha256:81bf98a16d3d7230e4a9123fcede243d71ea31a577113476ed43f1cdf4773162"
-checksum_source = "mise-versions"
 url = "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/719971048"
 
 [tools.fd."platforms.windows-x64"]
 checksum = "sha256:7edac75ef96b7e9a01ebb251a21ee86ea365a09adcfb865f1ec3346a906153b6"
-checksum_source = "mise-versions"
 url = "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/719974267"
 
@@ -432,25 +404,21 @@ specifiers = ["0.75.0"]
 
 [tools.fzf."platforms.linux-arm64"]
 checksum = "sha256:bd0717badb6a5620387e014bb94209aac4d9eab6ab77b5348eabb0833aeb4d59"
-checksum_source = "mise-versions"
 url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590838"
 
 [tools.fzf."platforms.linux-x64"]
 checksum = "sha256:0d6640f83582d991cf429754baad64b07e3a4e439a6019670f4b91da1314141c"
-checksum_source = "mise-versions"
 url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590794"
 
 [tools.fzf."platforms.macos-arm64"]
 checksum = "sha256:1e76698eb481436e42119bea6aa6e2bd9552ff090789d769c286e3c3a4e0ded6"
-checksum_source = "mise-versions"
 url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590797"
 
 [tools.fzf."platforms.windows-x64"]
 checksum = "sha256:e3fb809d48094bea7f9f4df03b2fea33ae6e28a6cd32fdad9970cd79e1103901"
-checksum_source = "mise-versions"
 url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_amd64.zip"
 url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590885"
 
@@ -528,25 +496,21 @@ matching = "uniclipboard-cli-"
 
 [tools."github:UniClipboard/UniClipboard"."platforms.linux-arm64"]
 checksum = "sha256:4889baeebc96ec3acfa771fa5f77b85497bcbd99504d835f9d0f13818f85c87d"
-checksum_source = "mise-versions"
 url = "https://github.com/UniClipboard/UniClipboard/releases/download/v1.6.2/uniclipboard-cli-1.6.2-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/UniClipboard/UniClipboard/releases/assets/738863997"
 
 [tools."github:UniClipboard/UniClipboard"."platforms.linux-x64"]
 checksum = "sha256:11f5a1d7c68f376ed89e3a6a6bbec88e10b78a79cdf95eeb1acb0b589c3b70de"
-checksum_source = "mise-versions"
 url = "https://github.com/UniClipboard/UniClipboard/releases/download/v1.6.2/uniclipboard-cli-1.6.2-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/UniClipboard/UniClipboard/releases/assets/738863993"
 
 [tools."github:UniClipboard/UniClipboard"."platforms.macos-arm64"]
 checksum = "sha256:3a849baa932a8b4864082a26e2ec591812c1279cd73e0111f91540aeeb52c50b"
-checksum_source = "mise-versions"
 url = "https://github.com/UniClipboard/UniClipboard/releases/download/v1.6.2/uniclipboard-cli-1.6.2-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/UniClipboard/UniClipboard/releases/assets/738864001"
 
 [tools."github:UniClipboard/UniClipboard"."platforms.windows-x64"]
 checksum = "sha256:0ed99a4a8922b244ade9588572e96b90531ecb8900e03ba2fcbe47c75a8b2e33"
-checksum_source = "mise-versions"
 url = "https://github.com/UniClipboard/UniClipboard/releases/download/v1.6.2/uniclipboard-cli-1.6.2-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/UniClipboard/UniClipboard/releases/assets/738864003"
 
@@ -597,25 +561,21 @@ specifiers = ["1.5.1"]
 
 [tools."github:julez-dev/chatuino"."platforms.linux-arm64"]
 checksum = "sha256:cdbbc62905b0306427ef3e73081e132027287ac022d78c62d76265bd32194151"
-checksum_source = "mise-versions"
 url = "https://github.com/julez-dev/chatuino/releases/download/v1.5.1/chatuino_Linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/julez-dev/chatuino/releases/assets/718258458"
 
 [tools."github:julez-dev/chatuino"."platforms.linux-x64"]
 checksum = "sha256:9249652d1862acd16bfe6edcd467bf2f6d342e449c44113cbc0ccf3ae8186a4c"
-checksum_source = "mise-versions"
 url = "https://github.com/julez-dev/chatuino/releases/download/v1.5.1/chatuino_Linux_x86_64.tar.gz"
 url_api = "https://api.github.com/repos/julez-dev/chatuino/releases/assets/718258541"
 
 [tools."github:julez-dev/chatuino"."platforms.macos-arm64"]
 checksum = "sha256:8467c55a134d6caa7671e960ebfa2316477d031778a6145cdbbdd267bbfc90b3"
-checksum_source = "mise-versions"
 url = "https://github.com/julez-dev/chatuino/releases/download/v1.5.1/chatuino_Darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/julez-dev/chatuino/releases/assets/718258525"
 
 [tools."github:julez-dev/chatuino"."platforms.windows-x64"]
 checksum = "sha256:fa4ea1066fdb718ea6c370862a223b1a902166eb51ddb6b08c5744a6418b1b7a"
-checksum_source = "mise-versions"
 url = "https://github.com/julez-dev/chatuino/releases/download/v1.5.1/chatuino_Windows_x86_64.zip"
 url_api = "https://api.github.com/repos/julez-dev/chatuino/releases/assets/718258457"
 
@@ -731,25 +691,21 @@ specifiers = ["0.47.1"]
 
 [tools.jj."platforms.linux-arm64"]
 checksum = "sha256:0f300e1576de8dabe0a9dedf0b87ae44f8accea5cf54d9a342a51061c1fb1bcd"
-checksum_source = "mise-versions"
 url = "https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/jj-vcs/jj/releases/assets/711486709"
 
 [tools.jj."platforms.linux-x64"]
 checksum = "sha256:d4b657f622ee50929c8916466dfa3d6a6c17a0a32b50e7b2c793707ec9ebcad7"
-checksum_source = "mise-versions"
 url = "https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-x86_64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/jj-vcs/jj/releases/assets/711489795"
 
 [tools.jj."platforms.macos-arm64"]
 checksum = "sha256:50129b527f7cd6aef82aebd4bb2b670bb56766adc509ef3279c4327aa3592255"
-checksum_source = "mise-versions"
 url = "https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/jj-vcs/jj/releases/assets/711488052"
 
 [tools.jj."platforms.windows-x64"]
 checksum = "sha256:72f9f80bc99d07a7f48d5f219cf5bab91f7e906e4b53f6c827948e646cd1152f"
-checksum_source = "mise-versions"
 url = "https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/jj-vcs/jj/releases/assets/711497973"
 
@@ -781,25 +737,21 @@ specifiers = ["1.124.0"]
 
 [tools.process-compose."platforms.linux-arm64"]
 checksum = "sha256:98e02400a05d1da74a6506a4ffb2682b1205b18f02ecfbfdea1005f9389fc52d"
-checksum_source = "mise-versions"
 url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_linux_arm64.tar.gz"
 url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/679841807"
 
 [tools.process-compose."platforms.linux-x64"]
 checksum = "sha256:487ce011d5324b4578d3ec1860aaa1dd3a95bd4b2b433e03791f73a23d215fd3"
-checksum_source = "mise-versions"
 url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_linux_amd64.tar.gz"
 url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/679841813"
 
 [tools.process-compose."platforms.macos-arm64"]
 checksum = "sha256:818e29bdb75ec5c5e1fa9af64773964f513c8d0fe995c2e48328b4eaa1ea4789"
-checksum_source = "mise-versions"
 url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_darwin_arm64.tar.gz"
 url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/679841803"
 
 [tools.process-compose."platforms.windows-x64"]
 checksum = "sha256:a77d51dcb34e3e8d2b88af372ada7ca8a62cb87f0c6af0f78834c0fd6c95e2a7"
-checksum_source = "mise-versions"
 url = "https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_windows_amd64.zip"
 url_api = "https://api.github.com/repos/F1bonacc1/process-compose/releases/assets/679841804"
 
@@ -810,25 +762,21 @@ specifiers = ["0.20.0"]
 
 [tools.restic."platforms.linux-arm64"]
 checksum = "sha256:1188daded239bccb5952a01d2ad33e77a0d3dc34f9d9fc1e7fdda618d44938ef"
-checksum_source = "mise-versions"
 url = "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_linux_arm64.bz2"
 url_api = "https://api.github.com/repos/restic/restic/releases/assets/767545384"
 
 [tools.restic."platforms.linux-x64"]
 checksum = "sha256:0ccd9fa7885074a24603b051e01bf9bd8b5e45d6a1791e9d9887e9e9372107f7"
-checksum_source = "mise-versions"
 url = "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_linux_amd64.bz2"
 url_api = "https://api.github.com/repos/restic/restic/releases/assets/767546139"
 
 [tools.restic."platforms.macos-arm64"]
 checksum = "sha256:0962c515acd9fb6937a658e9d8505200f72a6a0c6a2d334c0290b8002377dfb7"
-checksum_source = "mise-versions"
 url = "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_darwin_arm64.bz2"
 url_api = "https://api.github.com/repos/restic/restic/releases/assets/767548483"
 
 [tools.restic."platforms.windows-x64"]
 checksum = "sha256:bba9061c3dce081701ab353ec8cb73a78be73b71a538aad560f2d1067602b7fe"
-checksum_source = "mise-versions"
 url = "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_windows_amd64.zip"
 url_api = "https://api.github.com/repos/restic/restic/releases/assets/767539617"
 
@@ -839,25 +787,21 @@ specifiers = ["16.0.0"]
 
 [tools.ripgrep."platforms.linux-arm64"]
 checksum = "sha256:0b0bddcfaf42be1f3c56bf929d70defd1a2d96f2577aecbd7029a3734ddb4740"
-checksum_source = "mise-versions"
 url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780739969"
 
 [tools.ripgrep."platforms.linux-x64"]
 checksum = "sha256:165451eaf35f977c0bd6cff1fb93e4fcce0ebd87e90a4b5e976507baf50f4a03"
-checksum_source = "mise-versions"
 url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780739448"
 
 [tools.ripgrep."platforms.macos-arm64"]
 checksum = "sha256:5a145656d5067144001bfce6648767fd3254599aa736f1ffdb7fb907760b8ca1"
-checksum_source = "mise-versions"
 url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780739338"
 
 [tools.ripgrep."platforms.windows-x64"]
 checksum = "sha256:f418ae83e63046a94a7b5f3a44bf3a169f66e689164856ecee02547131c73931"
-checksum_source = "mise-versions"
 url = "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/BurntSushi/ripgrep/releases/assets/780739355"
 
@@ -903,25 +847,21 @@ specifiers = ["1.27.0"]
 
 [tools.starship."platforms.linux-arm64"]
 checksum = "sha256:341f5cbf24699fa0b27ec88965ad25f862ea09e15d35a543fd6ffdff1d2aa00d"
-checksum_source = "mise-versions"
 url = "https://github.com/starship/starship/releases/download/v1.27.0/starship-aarch64-unknown-linux-musl.tar.gz"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/650074383"
 
 [tools.starship."platforms.linux-x64"]
 checksum = "sha256:3b94758850901717eb36aa1b53f8492c1322506ec6d41273bc6151e79ed8e4a1"
-checksum_source = "mise-versions"
 url = "https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/650074501"
 
 [tools.starship."platforms.macos-arm64"]
 checksum = "sha256:5362da8cb2928f98f3ce0ffda697cf0f8de70081db000dae316d6d3a404f6cf0"
-checksum_source = "mise-versions"
 url = "https://github.com/starship/starship/releases/download/v1.27.0/starship-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/650074353"
 
 [tools.starship."platforms.windows-x64"]
 checksum = "sha256:7764f861805376af2812dd78c84fadc16b714cf3f346baed9b597bfda8484403"
-checksum_source = "mise-versions"
 url = "https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/650074470"
 
@@ -1061,25 +1001,21 @@ specifiers = ["0.46.0"]
 
 [tools.zellij."platforms.linux-arm64"]
 checksum = "sha256:7ce8501136dab30767fea809191f39ca41d66d100082a96534539f49c7a53f0d"
-checksum_source = "mise-versions"
 url = "https://github.com/zellij-org/zellij/releases/download/v0.46.0/zellij-aarch64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/zellij-org/zellij/releases/assets/734910083"
 
 [tools.zellij."platforms.linux-x64"]
 checksum = "sha256:0940e467f99ca57aec5a63edcad633450d49cd6f22e8a7d9c686771a0d9f86ae"
-checksum_source = "mise-versions"
 url = "https://github.com/zellij-org/zellij/releases/download/v0.46.0/zellij-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/zellij-org/zellij/releases/assets/734911871"
 
 [tools.zellij."platforms.macos-arm64"]
 checksum = "sha256:716a1c7887be83cc813900012a156a4d8e0ee1468ac56c58a299c9d8898cdc90"
-checksum_source = "mise-versions"
 url = "https://github.com/zellij-org/zellij/releases/download/v0.46.0/zellij-aarch64-apple-darwin.tar.gz"
 url_api = "https://api.github.com/repos/zellij-org/zellij/releases/assets/734814747"
 
 [tools.zellij."platforms.windows-x64"]
 checksum = "sha256:be19eed784ed3dd22a3b179b8b79086c0e3ee67ddc836092a1ea9d4306dfd934"
-checksum_source = "mise-versions"
 url = "https://github.com/zellij-org/zellij/releases/download/v0.46.0/zellij-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/zellij-org/zellij/releases/assets/734819371"
 
