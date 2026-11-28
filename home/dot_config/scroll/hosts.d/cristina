@@ -20,7 +20,7 @@ output $out_middle {
     scale 1
     allow_tearing yes
     render_bit_depth 10
-    hdr on
+    hdr off
     layout_type horizontal
     layout_default_width 0.33333333
     layout_default_height 1
@@ -71,6 +71,9 @@ for_window [class="^steam$"] {
     move container to workspace panel
     set_size h 1
     set_size v 0.33333333
+}
+for_window [class="^steam$" instance="steamwebhelper" title="Steam Big Pictureモード"] {
+    move container to workspace 1
 }
 for_window [app_id="app.zen_browser.zen"] {
     move container to workspace 1
