@@ -515,19 +515,19 @@ url = "https://github.com/UniClipboard/UniClipboard/releases/download/v1.6.2/uni
 url_api = "https://api.github.com/repos/UniClipboard/UniClipboard/releases/assets/738864003"
 
 [[tools."github:atty303/konamate"]]
-version = "4.0.0"
+version = "4.0.1"
 backend = "github:atty303/konamate"
-specifiers = ["4.0.0"]
+specifiers = ["4.0.1"]
 
 [tools."github:atty303/konamate"."platforms.linux-arm64"]
-checksum = "sha256:9dfbddbd3a0c93a7576daeb3daa8977b4613342f3a756c7c1c55a16bcf548d26"
-url = "https://github.com/atty303/konamate/releases/download/v4.0.0/konamate-aarch64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/atty303/konamate/releases/assets/536211618"
+checksum = "sha256:4f9f1d9f5c8eda58922a80d6dbf41074884521e0195104aa9624e977b50ab112"
+url = "https://github.com/atty303/konamate/releases/download/v4.0.1/konamate-aarch64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/atty303/konamate/releases/assets/831296682"
 
 [tools."github:atty303/konamate"."platforms.linux-x64"]
-checksum = "sha256:15852fc0fee5e2c287b598bdad5b7e85b436c5f5365a19a728ff156bd6e68960"
-url = "https://github.com/atty303/konamate/releases/download/v4.0.0/konamate-x86_64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/atty303/konamate/releases/assets/536211607"
+checksum = "sha256:8470edaffa43cecf349977a71d05af8c0d189a427b9271e9c08a532b3dbc02e0"
+url = "https://github.com/atty303/konamate/releases/download/v4.0.1/konamate-x86_64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/atty303/konamate/releases/assets/831296631"
 
 [[tools."github:boyter/scc"]]
 version = "4.1.0"
@@ -810,6 +810,15 @@ version = "4.0.10"
 backend = "core:ruby"
 specifiers = ["4.0.10"]
 
+[tools.ruby."platforms.windows-x64"]
+checksum = "sha256:0d8f693bb4027378d2c92c285c0bb405f9825623bfbf2caad0d52acabbd4978c"
+url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-4.0.10-1/rubyinstaller-4.0.10-1-x64.7z"
+
+[[tools.ruby]]
+version = "4.0.10"
+backend = "core:ruby"
+specifiers = ["4.0.10"]
+
 [tools.ruby.options]
 compile = "false"
 precompiled_url = "jdx/ruby"
@@ -830,15 +839,6 @@ provenance = "github-attestations"
 checksum = "sha256:624211a09a77f20e7a7f6f743c4b6e0727e10240027ae40c8f369748459b9c9b"
 url = "https://github.com/jdx/ruby/releases/download/4.0.10-1/ruby-4.0.10.macos.tar.gz"
 provenance = "github-attestations"
-
-[[tools.ruby]]
-version = "4.0.10"
-backend = "core:ruby"
-specifiers = ["4.0.10"]
-
-[tools.ruby."platforms.windows-x64"]
-checksum = "sha256:0d8f693bb4027378d2c92c285c0bb405f9825623bfbf2caad0d52acabbd4978c"
-url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-4.0.10-1/rubyinstaller-4.0.10-1-x64.7z"
 
 [[tools.starship]]
 version = "1.27.0"

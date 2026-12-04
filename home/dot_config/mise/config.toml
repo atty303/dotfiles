@@ -147,7 +147,7 @@ entire = { version = "0.13.4", lazy = true }
   "macos/x64",
   "windows/x64",
 ] }
-"github:atty303/konamate" = { "version" = "4.0.0", "lazy" = true, "lazy_bins" = [
+"github:atty303/konamate" = { "version" = "4.0.1", "lazy" = true, "lazy_bins" = [
   "konamate",
 ], "os" = [
   "linux/arm64",
