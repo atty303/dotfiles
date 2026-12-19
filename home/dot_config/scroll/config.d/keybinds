@@ -11,8 +11,8 @@ bindsym $mod+w kill
 
 # Start your launcher
 bindsym --no-repeat $mod+space exec $menu
-bindsym --no-repeat $mod+s exec noctalia msg screenshot-region
-bindsym --no-repeat $mod+Shift+s exec noctalia msg screenshot-window
+bindsym --no-repeat $mod+s exec host-exec noctalia msg screenshot-region
+bindsym --no-repeat $mod+Shift+s exec host-exec noctalia msg screenshot-window
 
 # Drag floating windows by holding down $mod and left mouse button.
 # Resize them with right mouse button + $mod.
