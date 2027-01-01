@@ -84,7 +84,7 @@ app_branches=(
 {{- end }}
 )
 
-if ! system_apps="$(flatpak list --system --app --columns=application,branch)"; then
+if ! system_apps="$(flatpak list --system --columns=application,branch)"; then
   printf 'Could not read system Flatpak applications.\n' >&2
   exit 1
 fi
@@ -113,7 +113,7 @@ for index in "${!app_ids[@]}"; do
   fi
 done
 
-if ! system_apps="$(flatpak list --system --app --columns=application,branch)"; then
+if ! system_apps="$(flatpak list --system --columns=application,branch)"; then
   printf 'Could not verify system Flatpak applications.\n' >&2
   exit 1
 fi

@@ -38,6 +38,18 @@ descriptor_url = "https://international.download.nvidia.com/GFNLinux/flatpak/gef
 
 [[flatpak.apps]]
 roles = ["desktop"]
+id = "org.fcitx.Fcitx5"
+remote = "flathub"
+branch = "stable"
+
+[[flatpak.apps]]
+roles = ["desktop"]
+id = "org.fcitx.Fcitx5.Addon.Mozc"
+remote = "flathub"
+branch = "stable"
+
+[[flatpak.apps]]
+roles = ["desktop"]
 id = "app.zen_browser.zen"
 remote = "flathub"
 branch = "stable"

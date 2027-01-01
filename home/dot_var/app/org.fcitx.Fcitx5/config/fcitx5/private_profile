@@ -1,0 +1,15 @@
+[Groups/0]
+Name=デフォルト
+Default Layout=us
+DefaultIM=mozc
+
+[Groups/0/Items/0]
+Name=keyboard-us
+
+[Groups/0/Items/1]
+Name=mozc
+Layout=us
+
+[GroupOrder]
+0=デフォルト
+

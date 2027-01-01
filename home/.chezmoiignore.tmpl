@@ -131,6 +131,9 @@ src/
 # Linux
 .local/share/fonts/
 {{ if or (ne .chezmoi.os "linux") (not (has "desktop" .roles)) }}
+.var/app/org.fcitx.Fcitx5/
+.config/autostart/org.fcitx.Fcitx5.desktop
+.local/bin/fcitx5-flatpak-launcher
 .var/app/io.mpv.Mpv/
 .var/app/com.obsproject.Studio/
 {{ end }}

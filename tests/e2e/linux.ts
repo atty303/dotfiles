@@ -489,7 +489,7 @@ done`,
       userExec(config, containerName, [
         "/bin/bash",
         "-c",
-        `set -euo pipefail; installed="$(flatpak list --system --app --columns=application,branch)"; while IFS=$'\\t' read -r id branch; do flatpak info --system "$id" >/dev/null; grep -Fqx "$id\t$branch" <<<"$installed"; done < <(chezmoi execute-template --source /tmp/source '{{ range .flatpak.apps }}{{ .id }}{{ "\\t" }}{{ .branch }}{{ "\\n" }}{{ end }}')`,
+        `set -euo pipefail; installed="$(flatpak list --system --columns=application,branch)"; while IFS=$'\\t' read -r id branch; do flatpak info --system "$id" >/dev/null; grep -Fqx "$id\t$branch" <<<"$installed"; done < <(chezmoi execute-template --source /tmp/source '{{ range .flatpak.apps }}{{ .id }}{{ "\\t" }}{{ .branch }}{{ "\\n" }}{{ end }}')`,
       ]).signal(signal),
     );
   }

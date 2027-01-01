@@ -1,0 +1,44 @@
+#!/usr/bin/python3
+import os
+import json
+import socket
+import syslog
+import sys
+import uuid
+
+
+def main():
+    run = uuid.uuid4().hex
+    enabled = os.environ.get("FCITX_LAUNCHER_LOG", "1") != "0"
+
+    def record(stage, **fields):
+        if enabled:
+            try:
+                syslog.syslog(syslog.LOG_INFO, json.dumps({"program": "fcitx5-flatpak-launcher", "run": run, "stage": stage, **fields}))
+            except Exception:
+                pass
+
+    display = os.environ.get("WAYLAND_DISPLAY")
+    runtime = os.environ.get("XDG_RUNTIME_DIR")
+    record("start", display=display, runtime_set=bool(runtime))
+    if not display or (not os.path.isabs(display) and not runtime):
+        record("error", error="missing_environment")
+        sys.exit("WAYLAND_DISPLAY and XDG_RUNTIME_DIR are required")
+
+    path = display if os.path.isabs(display) else os.path.join(runtime, display)
+    try:
+        connection = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+        connection.connect(path)
+        record("connected", path=path)
+        os.set_inheritable(connection.fileno(), True)
+        env = os.environ.copy()
+        env["WAYLAND_SOCKET"] = str(connection.fileno())
+        record("exec", application="org.fcitx.Fcitx5", installation="system")
+        os.execvpe("flatpak", ["flatpak", "run", "--system", "org.fcitx.Fcitx5"], env)
+    except OSError as error:
+        record("error", error=type(error).__name__, errno=error.errno)
+        raise
+
+
+if __name__ == "__main__":
+    main()

@@ -94,6 +94,11 @@ grep -Fq 'sudo flatpak remote-add --system --if-not-exists GeForceNOW https://in
 grep -Fq 'sudo flatpak install --system --assumeyes --noninteractive GeForceNOW com.nvidia.geforcenow//master' "$log"
 grep -Fq 'sudo flatpak install --system --assumeyes --noninteractive flathub it.mijorus.gearlever//stable' "$log"
 grep -Fq 'sudo flatpak install --system --assumeyes --noninteractive flathub org.winehq.Wine//stable-25.08' "$log"
+grep -Fq 'sudo flatpak install --system --assumeyes --noninteractive flathub org.fcitx.Fcitx5.Addon.Mozc//stable' "$log"
+if grep -Fq 'flatpak list --system --app ' "$log"; then
+  printf 'Flatpak extensions were excluded from the installed refs query\n' >&2
+  exit 1
+fi
 if grep -Eq -- '--user|uninstall|remote-delete' "$log"; then
   printf 'lifecycle script attempted a user or removal operation\n' >&2
   exit 1
