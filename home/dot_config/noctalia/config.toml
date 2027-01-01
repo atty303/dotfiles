@@ -28,7 +28,7 @@ thickness = 60
     [[bar.default.capsule_group]]
     accordion = false
     accordion_direction = "end"
-    border = "surface_variant"
+    border = "surface_container"
     enabled = true
     fill = "surface"
     id = "g2"
@@ -70,9 +70,8 @@ thickness = 60
     widget_spacing = 12
 
 [dock]
-enabled = true
+enabled = false
 launcher_position = "start"
-monitors = [ "DP-2", "DP-3" ]
 show_dots = true
 
 [location]
